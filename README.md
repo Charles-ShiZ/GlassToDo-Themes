@@ -4,6 +4,10 @@
 
 选择「下载主题」保存文件，再到 GlassToDo 设置 → 主题 → 导入主题 中打开该文件。
 
+[![下载全部主题](downloads/download-all.svg)](https://charles-shiz.github.io/GlassToDo-Themes/downloads/GlassToDo全部主题.zip)
+
+压缩包包含下方全部 26 款主题。解压后，在「导入主题」中选择想使用的主题文件。
+
 <table>
   <tr>
     <td align="center" valign="top"><a href="previews/jeweledApple.webp"><img src="previews/jeweledApple.webp" width="288" alt="星光苹果树主题的 GlassToDo 待办面板实机截图"></a><br><strong>星光苹果树</strong><br><a href="https://charles-shiz.github.io/GlassToDo-Themes/packages/星光苹果树.glasstodotheme">下载主题</a></td>

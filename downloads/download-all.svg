@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="36" viewBox="0 0 160 36">
+  <rect width="160" height="36" rx="7" fill="#22624f"/>
+  <path d="M20 10v11m-4-4 4 4 4-4m-11 5v4h14v-4" stroke="white" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="94" y="23" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="15" font-weight="600">下载全部主题</text>
+</svg>
